@@ -1,0 +1,30 @@
+Law texts
+
+The texts in this repository are tax laws, decree-laws, decrees and, as the crawl reaches them, portarias, resoluções and instruções normativas of the finance secretariat of the State of Mato Grosso (Estado de Mato Grosso) as shown in the tax legislation database of the Secretaria de Estado de Fazenda de Mato Grosso on https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf ("Legislação Tributária"). The database holds tax law and related administrative law, not all the law of the state.
+
+Terms of the site
+
+The database links no terms-of-use, licence or copyright page (frameset, header page and menu page read 2026-12-13, 22:48Z to 23:01Z). The words on the entry pages are "Legislação Tributária", "Última Atualização ( 28/11/2025 )" and the names of the list columns. Each act page carries this note:
+
+"Nota: " Os documentos contidos nesta base de dados têm caráter meramente informativo. Somente os textos publicados no Diário Oficial estão aptos à produção de efeitos legais.""
+
+The site does not forbid automated reading or reuse and does not ask for a notice, permission, registration or contract.
+
+robots.txt, https://app1.sefaz.mt.gov.br/robots.txt (read 2026-12-13T22:48:43Z): HTTP 404 (no robots file exists).
+
+Copyright
+
+Lei nº 9.610, de 19 de fevereiro de 1998 (https://www.planalto.gov.br/ccivil_03/leis/l9610.htm, read 2026-12-13):
+
+"Art. 8º Não são objeto de proteção como direitos autorais de que trata esta Lei: [...] IV - os textos de tratados ou convenções, leis, decretos, regulamentos, decisões judiciais e demais atos oficiais;"
+
+Notes on the text
+
+- The texts are not the official version (see the database's note above); only the Diário Oficial do Estado de Mato Grosso is authoritative.
+- Each act is the text shown on the act page of the database, with the notes of the database on later changes where it prints them. The categories that the database lists as "-Revogado/-Revogada", federal acts and CONFAZ acts are not taken.
+- The front-matter field "status" is a rule of this collection, not a statement of the site: in_force when the page names amending or repealing acts or shows struck wording, as_enacted otherwise.
+- Signatures are images on the site and are absent here.
+- A line "## <designation>" before each article is added by this collection for splitting; it is not part of the official text.
+- Text is otherwise verbatim: nothing repaired, translated or summarised.
+
+Attribution: Fonte: Secretaria de Estado de Fazenda de Mato Grosso, Legislação Tributária, https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf
