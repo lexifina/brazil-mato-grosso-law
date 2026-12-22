@@ -1,0 +1,23 @@
+{
+ "corpus": "br/mato-grosso/acts",
+ "path": "brazil/mato-grosso/acts",
+ "publisher": "Secretaria de Estado de Fazenda de Mato Grosso (base Legislação Tributária)",
+ "name": "Mato Grosso",
+ "code": "BR-MT",
+ "language": "pt",
+ "level": "subnational",
+ "jurisdiction_unit": "Estado de Mato Grosso",
+ "acts": 5366,
+ "history": "current-only",
+ "checked_on": "2026-12-14",
+ "source": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/legislacaotribut.nsf/Ato?OpenView",
+ "crawl": {
+  "host": "app1.sefaz.mt.gov.br",
+  "requests": 5171,
+  "started": "2026-12-13T23:19:13Z",
+  "updated": "2026-12-14T01:04:23Z",
+  "status": "done",
+  "note": "category 54 Instrução Normativa SEFAZ, view page 1, 32 rows listed; skipped 54 skipped 54 documents (no text, short or failed); view pages failed 0"
+ },
+ "record_note": "working text of the finance secretariat's legislation database (the database says its documents are \"meramente informativo\"; only the Diário Oficial text has legal effect). Categories taken: Lei, Decreto-Lei, Decreto, then Portaria, Resolução SEFAZ, Instrução Normativa SEFAZ; the \"-Revogado/-Revogada\" categories, federal acts and CONFAZ acts are not taken. The database covers tax and related administrative legislation only, not the whole state law. status is a rule of the collection, not a statement of the site: in_force when the page names amending or repealing acts or shows struck wording (text carries the database's amendment notes), as_enacted otherwise. Signatures are images on the site and are absent."
+}
