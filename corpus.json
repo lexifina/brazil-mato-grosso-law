@@ -19,5 +19,9 @@
   "status": "done",
   "note": "category 54 Instrução Normativa SEFAZ, view page 1, 32 rows listed; skipped 54 skipped 54 documents (no text, short or failed); view pages failed 0"
  },
- "record_note": "working text of the finance secretariat's legislation database (the database says its documents are \"meramente informativo\"; only the Diário Oficial text has legal effect). Categories taken: Lei, Decreto-Lei, Decreto, then Portaria, Resolução SEFAZ, Instrução Normativa SEFAZ; the \"-Revogado/-Revogada\" categories, federal acts and CONFAZ acts are not taken. The database covers tax and related administrative legislation only, not the whole state law. status is a rule of the collection, not a statement of the site: in_force when the page names amending or repealing acts or shows struck wording (text carries the database's amendment notes), as_enacted otherwise. Signatures are images on the site and are absent."
+ "record_note": "working text of the finance secretariat's legislation database (the database says its documents are \"meramente informativo\"; only the Diário Oficial text has legal effect). Categories taken: Lei, Decreto-Lei, Decreto, then Portaria, Resolução SEFAZ, Instrução Normativa SEFAZ; the \"-Revogado/-Revogada\" categories, federal acts and CONFAZ acts are not taken. The database covers tax and related administrative legislation only, not the whole state law. status is a rule of the collection, not a statement of the site: in_force when the page names amending or repealing acts or shows struck wording (text carries the database's amendment notes), as_enacted otherwise. Signatures are images on the site and are absent.",
+ "in_force_trailer": "In-force",
+ "history_from": "1966-12-19",
+ "record_to": "2026-12-14",
+ "coverage": "5366 acts: 3099 dated by their own heading, from 1966-12-19 to 2026-12-07; 2267 undated; current text only, as the publisher gave it"
 }
